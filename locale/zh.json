@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "本地队列状态",
+    "description": "在设置或 DeepSeek Harness 对话中查看本地队列数量与执行器状态。"
+  }
+}

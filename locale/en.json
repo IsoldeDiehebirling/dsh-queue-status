@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Queue Status",
+    "description": "See local queue counts and runner diagnostics in Settings or in a DeepSeek Harness chat."
+  }
+}
